@@ -18,7 +18,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        python-version: ["3.11"] # requires python<=3.11
+        python-version: ["3.8"] # requires python<=3.11
         model: [yolov5n]
     steps:
       - uses: actions/checkout@v4
