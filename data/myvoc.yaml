@@ -1,0 +1,8 @@
+train: C:\桌面\yolov5-master\VOCData\dataSet_path\train.txt
+val: C:\桌面\yolov5-master\VOCData\dataSet_path\val.txt
+
+# number of classes
+nc: 2
+
+# class names
+names: ["1", "2"]

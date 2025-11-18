@@ -1,0 +1,10 @@
+C:/桌面/yolov5-master/VOCData/images/1_12.JPG
+C:/桌面/yolov5-master/VOCData/images/1_22.JPG
+C:/桌面/yolov5-master/VOCData/images/1_36.JPG
+C:/桌面/yolov5-master/VOCData/images/1_40.JPG
+C:/桌面/yolov5-master/VOCData/images/1_43.JPG
+C:/桌面/yolov5-master/VOCData/images/1_69.JPG
+C:/桌面/yolov5-master/VOCData/images/1_70.JPG
+C:/桌面/yolov5-master/VOCData/images/1_86.JPG
+C:/桌面/yolov5-master/VOCData/images/1_89.JPG
+C:/桌面/yolov5-master/VOCData/images/1_96.JPG
